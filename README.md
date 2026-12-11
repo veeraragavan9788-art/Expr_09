@@ -113,9 +113,9 @@ plt.show()
 
 ## Developed By
 
-**Name:** PRIYANKA P
+**Name:** INDHU V
 
-**Register No:** 21224230212
+**Register No:** 21225040132
 
 ## Output
 
